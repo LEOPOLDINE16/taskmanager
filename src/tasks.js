@@ -4,6 +4,6 @@ function addTask(task) {
 addTask("Learn Git");
 
 function addTask(task) {
-    console.log("Task successfully:", task);
+    console.log("Version MASTER:", task);
 }
 
